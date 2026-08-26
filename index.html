@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ishani ♡</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  min-height:100vh;
+  font-family:Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(circle at top,#5d4169 0%,#251b32 42%,#0e0b15 100%);
+  color:white;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+.stars{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+}
+
+.star{
+  position:absolute;
+  width:3px;
+  height:3px;
+  background:white;
+  border-radius:50%;
+  opacity:.7;
+  animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+  from{opacity:.15;transform:scale(.7)}
+  to{opacity:.9;transform:scale(1.3)}
+}
+
+.container{
+  min-height:100vh;
+  padding:55px 22px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.heart{
+  font-size:58px;
+  animation:beat 1.6s infinite;
+  filter:drop-shadow(0 0 18px rgba(255,170,210,.6));
+}
+
+@keyframes beat{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.12)}
+}
+
+h1{
+  font-size:42px;
+  margin:18px 0 10px;
+  letter-spacing:1px;
+}
+
+.subtitle{
+  max-width:600px;
+  line-height:1.7;
+  color:#e8dce9;
+  font-size:17px;
+  margin-bottom:35px;
+}
+
+.tap-box{
+  width:min(430px,92vw);
+  padding:28px 20px;
+  border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.07);
+  backdrop-filter:blur(14px);
+  border-radius:28px;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.tap-box p{
+  color:#ddd0df;
+  margin-bottom:20px;
+}
+
+button{
+  border:none;
+  padding:16px 30px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#ff9fcf,#c982ff);
+  color:white;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 8px 30px rgba(210,120,220,.35);
+  transition:.25s;
+}
+
+button:active{
+  transform:scale(.94);
+}
+
+.counter{
+  margin-top:16px;
+  font-size:13px;
+  color:#bdaec2;
+}
+
+.message{
+  margin-top:25px;
+  min-height:100px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+  line-height:1.6;
+  color:#fff3fa;
+  animation:fade .5s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.final{
+  display:none;
+  margin-top:35px;
+  max-width:600px;
+  padding:30px 24px;
+  border-radius:28px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);
+  line-height:1.8;
+  animation:fade 1s ease;
+}
+
+.final h2{
+  margin-bottom:15px;
+  font-size:28px;
+}
+
+.final p{
+  color:#eaddea;
+  font-size:17px;
+}
+
+.signature{
+  margin-top:22px;
+  font-size:20px;
+  color:#ffc8e3;
+}
+
+.floating{
+  position:fixed;
+  pointer-events:none;
+  animation:floatUp 4s linear forwards;
+  font-size:22px;
+}
+
+@keyframes floatUp{
+  0%{
+    transform:translateY(0) scale(.8);
+    opacity:0;
+  }
+  15%{opacity:1}
+  100%{
+    transform:translateY(-100vh) scale(1.4);
+    opacity:0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+  <div class="heart">♡</div>
+
+  <h1>For Ishani</h1>
+
+  <p class="subtitle">
+    Some things are difficult to explain with words...
+    so I made you a little place where you can discover them,
+    one tap at a time.
+  </p>
+
+  <div class="tap-box">
+
+    <p>
+      There is something I want you to remember.
+      Don't rush. Just tap. ♡
+    </p>
+
+    <button onclick="nextMessage()">Tap for a little reminder ✨</button>
+
+    <div class="message" id="message">
+      Your first little reminder is waiting...
+    </div>
+
+    <div class="counter" id="counter">
+      0 / 12
+    </div>
+
+  </div>
+
+  <div class="final" id="final">
+
+    <h2>And one last thing... ♡</h2>
+
+    <p>
+      Ishani, I don't see you as just someone who looks beautiful.
+      I see the little things in you that make you <i>you</i>.
+      The way you feel deeply, the way you care,
+      the softness in your heart and the person you are
+      when nobody is watching.
+    </p>
+
+    <br>
+
+    <p>
+      You don't have to be perfect to be precious.
+      You don't have to compare yourself with anyone.
+      And you definitely don't have to become someone else
+      to be worthy of being loved.
+    </p>
+
+    <br>
+
+    <p>
+      If I had to choose you again,
+      knowing everything I know now,
+      <b>I would still choose you.</b>
+    </p>
+
+    <div class="signature">
+      You are more beautiful than you give yourself credit for. ♡
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+
+const messages = [
+
+  "You are genuinely beautiful — and I'm not only talking about your face. ♡",
+
+  "There is something very peaceful about the way you are. You have a softness that is rare.",
+
+  "You are one of those people whose presence can make an ordinary moment feel special.",
+
+  "I love how deeply you feel things. Please never think that your sensitivity makes you weak.",
+
+  "You have a beautiful soul, Ishani. And honestly, that's the part of you I treasure the most.",
+
+  "You don't need to look like anyone else. Your own kind of beautiful is enough.",
+
+  "The little things you probably don't even notice about yourself are sometimes the things I notice the most.",
+
+  "You deserve to look at yourself with the same kindness with which you look at the people you love.",
+
+  "If you could see yourself through my eyes for even one minute, you would understand why I keep telling you how beautiful you are.",
+
+  "Your imperfections don't take away from your beauty. They are part of the person I know and care about.",
+
+  "I don't want a perfect version of you. I want the real you — the one who laughs, overthinks, feels deeply and keeps going.",
+
+  "And yes... if I had to choose you again, I would. Without hesitation. ♡"
+
+];
+
+let index = 0;
+
+function nextMessage(){
+
+  if(index < messages.length){
+
+    const box = document.getElementById("message");
+
+    box.style.animation = "none";
+    void box.offsetWidth;
+    box.style.animation = "fade .5s ease";
+
+    box.innerHTML = messages[index];
+
+    index++;
+
+    document.getElementById("counter").innerText =
+      index + " / " + messages.length;
+
+    createHeart();
+
+    if(index === messages.length){
+      setTimeout(()=>{
+        document.getElementById("final").style.display="block";
+        document.getElementById("final").scrollIntoView({
+          behavior:"smooth"
+        });
+      },700);
+    }
+
+  }
+
+}
+
+function createHeart(){
+
+  const heart=document.createElement("div");
+
+  heart.className="floating";
+
+  const symbols=["♡","♥","✨","💗","🌸"];
+
+  heart.innerText =
+    symbols[Math.floor(Math.random()*symbols.length)];
+
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.bottom="0px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>{
+    heart.remove();
+  },4000);
+}
+
+
+// create stars
+
+for(let i=0;i<80;i++){
+
+  const star=document.createElement("div");
+
+  star.className="star";
+
+  star.style.left=Math.random()*100+"%";
+  star.style.top=Math.random()*100+"%";
+
+  star.style.animationDelay=
+    Math.random()*3+"s";
+
+  document.getElementById("stars").appendChild(star);
+
+}
+
+</script>
+
+</body>
+      </html>
