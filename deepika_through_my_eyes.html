@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Through My Eyes — Deepika ♡</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,serif}
+body{min-height:100vh;color:#fff;background:#07070d;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 50% 15%,#4a203e 0,transparent 35%),radial-gradient(circle at 15% 85%,#18234a 0,transparent 35%),#07070d}
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.star{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;opacity:.5;animation:tw 3s infinite alternate}
+@keyframes tw{to{opacity:.1;transform:scale(.4)}}
+main{width:min(580px,92%);margin:auto;padding:55px 0 70px;text-align:center}
+.kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;opacity:.5}
+h1{font-size:clamp(40px,11vw,66px);font-weight:normal;margin:12px 0}
+.subtitle{font-size:17px;line-height:1.75;color:#d8ccd5}
+.panel{margin-top:30px;padding:30px 22px;border-radius:30px;background:#ffffff0b;border:1px solid #ffffff20;backdrop-filter:blur(15px);box-shadow:0 25px 80px #0009}
+.icon{font-size:48px;margin-bottom:8px;text-shadow:0 0 25px #ff91b5}
+.question{font-size:21px;line-height:1.65;min-height:105px;display:flex;align-items:center;justify-content:center}
+.choices{display:grid;gap:11px}
+button{width:100%;padding:15px 18px;border-radius:17px;border:1px solid #ffffff20;background:#ffffff0b;color:#fff;font:16px Georgia,serif;cursor:pointer;transition:.25s}
+button:active{transform:scale(.98);background:#ffffff16}
+.reply{display:none;margin-top:18px;padding:20px;border-radius:20px;background:#ff9fbc0c;border:1px solid #ffabc733;color:#f3e5ec;line-height:1.8;font-size:17px}
+.reply.show{display:block;animation:fade .45s ease}
+.progress{font-size:11px;opacity:.4;margin-top:14px}
+.final{display:none;animation:fade .6s ease}
+.final p{font-size:17px;line-height:1.9;color:#f1e5eb}
+.pink{color:#ffafc8!important;font-size:20px;font-weight:bold}
+.note{font-size:12px;opacity:.4;margin-top:20px}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="stars">
+<span class="star" style="left:7%;top:12%"></span><span class="star" style="left:18%;top:38%"></span>
+<span class="star" style="left:31%;top:8%"></span><span class="star" style="left:48%;top:24%"></span>
+<span class="star" style="left:65%;top:10%"></span><span class="star" style="left:82%;top:29%"></span>
+<span class="star" style="left:93%;top:63%"></span><span class="star" style="left:12%;top:80%"></span>
+</div>
+
+<main>
+<div class="kicker">a little perspective</div>
+<h1>Through My Eyes ♡</h1>
+<p class="subtitle">You don't always see yourself the way I see you.<br>So for a few minutes, borrow my eyes.</p>
+
+<section class="panel" id="game">
+<div class="icon" id="icon">🪞</div>
+<div class="question" id="question">If you could erase one thing you dislike about yourself, what would you erase?</div>
+<div class="choices" id="choices">
+<button onclick="answer(0)">My appearance</button>
+<button onclick="answer(1)">My personality</button>
+<button onclick="answer(2)">My flaws</button>
+<button onclick="answer(3)">Something from my past</button>
+</div>
+<div class="reply" id="reply"></div>
+<div class="progress" id="progress">Question 1 of 4</div>
+</section>
+
+<section class="panel final" id="final">
+<div class="icon">∞</div>
+<h2 style="font-weight:normal;font-size:28px">Now, my answer.</h2>
+<p>Deepika, tum sirf sundar nahi ho. Tum ek genuinely <b>pure soul</b> ho — soft, innocent, deeply feeling, aur apne tareeke se incredibly strong.</p>
+<p>Kabhi-kabhi jab tum khud ko achha nahi samajh paati, main tumhe dekhta hoon aur mujhe tum mein woh khoobsurti nazar aati hai jo sirf chehre mein nahi, poore insaan mein hoti hai.</p>
+<p>Tumhari imperfections mujhe tumse door nahi karti. Woh bas tumhe human banati hain. Tumhe perfect hone ki zarurat nahi hai to deserve love.</p>
+<p>Aur sach kahun — tumhe dekhte hue mujhe kabhi-kabhi <b>khud mein bhi ek better version</b> nazar aata hai.</p>
+<p class="pink">Deepika, main tumse bohot pyaar karta hoon. ♡<br><br>Humara love eternal hai — pure, deep, and beyond time. ∞</p>
+<p>Agar zindagi mujhe tumhe dobara choose karne ka mauka de, <strong>I would still choose you.</strong> 🤍</p>
+<div class="note">You don't have to see yourself perfectly. Just don't forget that someone sees your beauty clearly.</div>
+</section>
+</main>
+
+<script>
+const steps=[
+{
+q:"Ab batao… tumhe apne andar kya change karna hai?",
+o:["I overthink too much","I feel too much","I am not strong enough","I don't feel special"],
+r:[
+"Overthinking tumhe difficult nahi banata. It means your mind cares about things deeply. Main tumhari sensitivity ko weakness nahi maanta.",
+"Too much feel karna defect nahi hai. Tumhari depth hi tumhari feelings ko genuine banati hai.",
+"Strong hone ka matlab har waqt okay rehna nahi hota. Kabhi toot kar bhi khade rehna strength hai. Aur main tumhari strength dekhta hoon.",
+"Jo cheez tum khud mein nahi dekh paati, iska matlab ye nahi ki woh tumhare andar hai hi nahi. Kabhi-kabhi bas apne aap ko doosri nazar se dekhna padta hai."
+]},
+{
+q:"Agar tumhe lagta hai ki tum lovable nahi ho, tumhe aisa kyun lagta hai?",
+o:["Because I'm not perfect","Because I make mistakes","Because I disappoint people sometimes","I don't really know"],
+r:[
+"Perfect hona love ki condition nahi hai. Main kisi perfect version se pyaar nahi karta — main tumse karta hoon.",
+"Galti karna tumhe bad person nahi banata. Tumhari mistakes tumhari poori identity nahi hain.",
+"Har kisi ko kabhi na kabhi disappoint karna human hai. Tumhari value kisi ek moment se decide nahi hoti.",
+"Maybe tumhe aaj answer pata hona bhi zaroori nahi. Bas meri baat yaad rakhna: tumhe loved feel karne ke liye perfect explanation nahi chahiye."
+]},
+{
+q:"Ab ek honest question… tum apne baare mein kya dekhna chahti ho?",
+o:["My beauty","My worth","My strength","Something good in myself"],
+r:[
+"Main tumhari beauty dekhta hoon — lekin sirf face wali nahi. Tumhari smile, softness aur jis tarah tum feel karti ho, woh bhi beauty hai.",
+"Tumhari worth tumhare looks, achievements ya kisi aur ki opinion se decide nahi hoti. Tum as a person valuable ho.",
+"Tum jitna apne aap ko weak samajhti ho, usse zyada strong ho. Tum feel karti ho, phir bhi aage badhti ho.",
+"Then let me be the reminder until you can see it yourself. Tumhare andar bohot kuch achha hai — shayad abhi tumhari nazar us tak nahi pahunch rahi."
+]}
+];
+
+let step=0;
+function loadStep(){
+let s=steps[step];
+document.getElementById("icon").textContent=["🌙","🤍","✨"][step];
+document.getElementById("question").textContent=s.q;
+document.getElementById("reply").className="reply";
+document.getElementById("reply").textContent="";
+document.getElementById("progress").textContent="Question "+(step+2)+" of 4";
+let c=document.getElementById("choices"); c.innerHTML="";
+s.o.forEach((x,i)=>{let b=document.createElement("button");b.textContent=x;b.onclick=()=>answer(i);c.appendChild(b)});
+}
+function answer(i){
+let s=steps[step],r=document.getElementById("reply");
+r.textContent=s.r[i];r.className="reply show";
+document.querySelectorAll("#choices button").forEach(b=>b.disabled=true);
+setTimeout(()=>{step++; if(step<steps.length) loadStep(); else last()},1500);
+}
+function last(){
+document.getElementById("icon").textContent="♡";
+document.getElementById("question").textContent="One last question…";
+document.getElementById("progress").textContent="The last one";
+document.getElementById("reply").className="reply";
+let c=document.getElementById("choices");c.innerHTML="";
+let b=document.createElement("button");b.textContent="Show me how you see me ♡";
+b.onclick=()=>{document.getElementById("game").style.display="none";document.getElementById("final").style.display="block";window.scrollTo({top:0,behavior:"smooth"})};
+c.appendChild(b);
+}
+</script>
+</body>
+</html>
